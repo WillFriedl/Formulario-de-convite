@@ -1,0 +1,56 @@
+#app {
+    display: grid;
+    grid-template-columns: 33.59% 66.41%;
+
+    height: 100vh;
+
+}
+
+aside {
+    padding: 2rem;
+    max-width: 40rem;
+
+    .aside-container {
+        position: relative;
+        width: 100%;
+        max-width: 40rem;
+        overflow: hidden;
+
+        & header {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: left;
+            text-align: left;
+            padding: 3.2rem;
+
+            & img {
+                max-width: 4.6rem;
+                height: auto;
+            }
+
+            & h1 {
+                font: var(--text-logo);
+                color: var(--acent-pink);
+            }
+
+            & p {
+                font: var(--text-body-md-regu);
+                color: var(--text-body);
+            }
+
+            & + img {
+                width: 100%;
+                height: auto;
+                display: block;
+                border-radius: 1.2rem;
+            }
+        }
+    }
+}
+
+main {
+    overflow: auto;
+    padding: 2rem 2rem 2rem 0;
+}
