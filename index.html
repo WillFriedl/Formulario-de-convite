@@ -28,11 +28,61 @@
       
       <main>
         <div class="main-container">
-          <h2>Crie seu convite</h2>
-          <div class="about">
-            <img src="assets/icons/calendar.svg" alt="Ícone de calendário.">
-            <h5>Sobre o evento</h5>
-          </div>
+          <h1>Crie seu convite</h1>
+          
+          <form method="post" enctype="multipart/form-data">
+            <fieldset class="event-info">
+              <div class="about-event">
+                <img src="assets/icons/calendar.svg" alt="Ícone de calendário.">
+                <legend>Sobre o evento</legend>
+
+                <div class="input-wrapper">
+                  <label for="event-name">Título</label>
+                  <input id="event-name" name="event-name" type="text" placeholder="Nome do evento">
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="start-date">Início</label>
+                  <input id="start-date" name="start-date" type="date" lang="pt-br">
+                  <p>,</p>
+                  <input id="start-time" name="start-time" type="time" lang="pt-br">
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="end-date">Fim</label>
+                  <input id="end-date" name="end-date" type="date" lang="pt-br">
+                  <p>,</p>
+                  <input id="end-time" name="end-time" type="time" lang="pt-br">
+                </div>
+
+                <div class="input-wrapper">
+                  <label for="type">Tipo</label>
+                  <div class="type-wrapper">
+                    <img src="assets/icons/bulding.svg" alt="Ícone de prédio.">
+                    <input id="in-person" name="bulding" type="radio">
+                    <label for="in-person">Presencial</label>
+                  </div>
+
+                  <div class="type-wrapper">
+                    <img src="assets/icons/video.svg" alt="Ícone de vídeo.">
+                    <input id="online" name="video" type="radio">
+                    <label for="online">Online</label>
+                  </div>
+
+                  <div class="input-wrapper">
+                    <label for="address">Local</label>
+                    <input id="location" name="location" type="address" placeholder="Link ou endreço">
+                  </div>
+
+                  <div class="input-wrapper">
+                    <label for="description">Descrição</label>
+                    <textarea name="description" id="description" cols="40" rows="5" placeholder="Escreva sobre os detalhes do evento"></textarea>   
+                    </textarea>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+          </form>
         </div>
       </main>
     </div>
