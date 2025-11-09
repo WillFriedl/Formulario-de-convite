@@ -1,0 +1,38 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.6rem;
+
+  & .radio-option-wrapper {
+    & input {
+      all: unset;
+      position: absolute;
+      inset: 0;
+    } 
+
+    display: flex;
+    position: relative;
+    gap: 4rem;
+
+    border: 1px solid var(--input-stroke);
+    border-radius: 0.8rem;
+    background-color: var(--input-base);
+
+    padding: 1.7rem;
+  }
+}
+
+.radio-group {
+  display: flex;
+ 
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &:has(:checked) {
+    background-color: var(--input-stroke);
+  }
+  
+}
+

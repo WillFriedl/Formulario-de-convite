@@ -1,14 +1,21 @@
 #app {
     display: grid;
+
     grid-template-columns: 33.59% 66.41%;
-
+    gap: 2rem;
+    
     height: 100vh;
+    overflow: hidden;
 
-}
+    margin: 0 auto;
+    padding: 2rem;
+    max-width: 128rem;
+    width: 100%;
+  }
 
 aside {
-    padding: 2rem;
     max-width: 40rem;
+    margin-left: 2rem;
 
     .aside-container {
         position: relative;
@@ -33,6 +40,8 @@ aside {
             & h1 {
                 font: var(--text-logo);
                 color: var(--acent-pink);
+
+                margin: 1.6rem 0 0 .4rem;
             }
 
             & p {
@@ -52,5 +61,33 @@ aside {
 
 main {
     overflow: auto;
-    padding: 2rem 2rem 2rem 0;
+    border-radius: 1.2rem;
+    margin-right: 2rem;
+
+    
+    background-color: var(--shape-body); 
+
+    color: white;
+
+    & .main-container {
+        padding: 8rem 13rem;
+    }
+
+    & h1 {
+      font: var(--text-heading-md);
+      color: var(--text-heading);
+
+      margin-bottom: 4rem;
+    }
+
+    & legend {
+      font: var(--text-heading-sm);
+      color: var(--text-heading);
+    }
+}
+
+.about-event {
+  display: flex;
+  margin-bottom: 2.4rem;
+  gap: 2rem;
 }
